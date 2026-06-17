@@ -99,18 +99,13 @@ const BLOQUE_CONFIG = {
   },
   "5": {
     fin_corte: [
-      "freedom|largo",
-      "freedom|corto",
-      "freedom|ruso",
+      //"queen berry|na"//,
       "queen berry|na",
-      "queen berry|ruso",
-      "moody blue|na",
-      "moody blue|ruso",
+      //"pink mondial|na"//,
       "pink mondial|na",
-      "white ohora|na",
-      "pink ohora|na",
+      "quick sand|na",
     ],
-    nacional: ["freedom", "queen berry", "moody blue", "pink mondial", "white ohora", "pink ohora"],
+    nacional: ["queen berry", "pink mondial", "quick sand"],
   },
   "6": {
     fin_corte: ["freedom|largo", "freedom|corto", "freedom|ruso"],
